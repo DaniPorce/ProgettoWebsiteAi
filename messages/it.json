@@ -1,0 +1,124 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "Chi sono",
+    "experience": "Esperienza",
+    "education": "Formazione",
+    "skills": "Competenze",
+    "projects": "Progetti",
+    "contact": "Contatti",
+    "cv": "Scarica CV"
+  },
+  "Hero": {
+    "greeting": "Ciao, sono",
+    "name": "Daniele Porcelli",
+    "role": "Laureato in Informatica",
+    "description": "Unisco competenze informatiche, curiosità tecnologica ed esperienza internazionale. Mi piace imparare, costruire soluzioni concrete e affrontare nuove sfide.",
+    "viewProjects": "Scopri i progetti",
+    "contactMe": "Contattami",
+    "location": "Vercelli, Italia"
+  },
+  "About": {
+    "eyebrow": "CHI SONO",
+    "title": "Tecnologia, persone e nuove sfide.",
+    "description": "Sono laureato in Informatica e ho maturato esperienze in contesti tecnologici, formativi e internazionali. Durante il mio percorso ho lavorato nell'automazione dei test software in Finlandia, nella formazione digitale e in progetti di collaborazione internazionale.",
+    "secondParagraph": "Mi interessa continuare a crescere nel mondo della tecnologia, dell'intelligenza artificiale e dello sviluppo software, senza perdere la dimensione pratica e umana del lavoro."
+  },
+  "Experience": {
+    "eyebrow": "PERCORSO PROFESSIONALE",
+    "title": "Esperienze",
+    "items": {
+      "domus": {
+        "role": "Volontario internazionale",
+        "company": "Domus",
+        "period": "2026",
+        "location": "Medio Oriente",
+        "description": "Collaborazione nelle attività quotidiane e nei progetti della comunità, lavorando con persone di diverse nazionalità e culture."
+      },
+      "withsecure": {
+        "role": "Automazione test software",
+        "company": "WithSecure",
+        "period": "Giugno – Agosto 2024",
+        "location": "Helsinki, Finlandia",
+        "description": "Sviluppo e automazione di test in Python per sistemi EDR. Utilizzo di Git, Bitbucket e Jenkins in un ambiente di lavoro internazionale."
+      },
+      "makerlab": {
+        "role": "Formatore Maker Lab",
+        "company": "CNOS-FAP Piemonte",
+        "period": "Novembre 2023 – Febbraio 2024",
+        "location": "Torino, Italia",
+        "description": "Attività formative e laboratori pratici su programmazione LEGO SPIKE, stampa 3D e micro:bit."
+      },
+      "teacher": {
+        "role": "Formatore informatico",
+        "company": "CNOS-FAP Piemonte",
+        "period": "Aprile – Maggio 2023",
+        "location": "Torino, Italia",
+        "description": "Lezioni ed esercitazioni per adulti sull'utilizzo di Microsoft Office e Google Workspace."
+      },
+      "technical": {
+        "role": "Affiancamento tecnico",
+        "company": "Fabrizio Porcelli",
+        "period": "Luglio 2017",
+        "location": "Vercelli, Italia",
+        "description": "Supporto in attività pratiche relative all'installazione di impianti elettrici e antenne TV."
+      }
+    }
+  },
+  "Education": {
+    "eyebrow": "FORMAZIONE",
+    "title": "Istruzione",
+    "degree": "Laurea triennale in Informatica",
+    "university": "Università del Piemonte Orientale",
+    "degreeGrade": "91/110",
+    "diploma": "Diploma di Perito Informatico",
+    "school": "Istituto Tecnico G. C. Faccio",
+    "diplomaGrade": "93/100"
+  },
+  "Skills": {
+    "eyebrow": "COSA SO FARE",
+    "title": "Competenze",
+    "programming": "Programmazione e sviluppo web",
+    "databases": "Database",
+    "tools": "Strumenti e sviluppo software",
+    "systems": "Sistemi operativi",
+    "artificialIntelligence": "AI Engineering – studio autonomo",
+    "aiTools": "Strumenti di intelligenza artificiale",
+    "productivity": "Produttività e collaborazione"
+  },
+  "Languages": {
+    "title": "Lingue",
+    "italian": "Italiano – Madrelingua",
+    "english": "Inglese – Utilizzato in contesti internazionali",
+    "spanish": "Spagnolo – Utilizzato in contesti internazionali"
+  },
+  "Contact": {
+    "eyebrow": "PARLIAMONE",
+    "title": "Hai un progetto o un'opportunità?",
+    "description": "Sono interessato a nuove esperienze professionali, collaborazioni e opportunità di crescita.",
+    "email": "Scrivimi",
+    "location": "Vercelli, Italia"
+  },
+    "Actions": {
+    "showGrade": "Mostra il voto finale",
+    "hideDetails": "Nascondi il voto",
+    "askAbout": "Scrivimi a proposito"
+  },
+  "Footer": {
+    "rights": "Tutti i diritti riservati.",
+    "madeWith": "Realizzato con curiosità e passione per la tecnologia."
+  },
+  "Projects": {
+    "eyebrow": "PROGETTI PERSONALI",
+    "title": "Idee trasformate in progetti.",
+    "description": "Sperimentazione, apprendimento e sviluppo di soluzioni concrete.",
+    "aiAgentTitle": "AI Agent con Python",
+    "aiAgentDescription": "Agente AI sviluppato con Python e modelli linguistici locali. Include conversazione, tool calling, cronologia e memoria persistente tramite SQLite.",
+    "aiAgentStack": "Python · Ollama · Qwen · SQLite",
+    "aiAgentStatus": "In sviluppo",
+    "withsecureTitle": "Software Test Automation",
+    "withsecureDescription": "Esperienza di automazione dei test in Python per sistemi Endpoint Detection and Response durante il tirocinio internazionale presso WithSecure.",
+    "withsecureStack": "Python · Git · Jenkins · EDR",
+    "experienceLabel": "Esperienza professionale"
+  }
+}
